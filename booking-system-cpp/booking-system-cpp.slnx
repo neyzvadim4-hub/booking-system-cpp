@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="booking-system-cpp.vcxproj" Id="64be1613-3a97-486d-808d-a57541e283c3" />
+</Solution>
